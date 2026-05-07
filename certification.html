@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certifications | Mamatha</title>
+    <meta name="description" content="Mamatha's professional certifications">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Mamatha.</div>
+        <div class="menu-toggle">☰</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="certification.html">Certification</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">Certifications</h2>
+        
+        <div class="cert-grid">
+            <!-- Certification Placeholder 1 -->
+            <div class="cert-card glass-card">
+                <div class="cert-icon">📜</div>
+                <h3>Web Development Bootcamp</h3>
+                <p>Issued by: Udemy</p>
+                <br>
+                <a href="#" class="btn view-cert-btn" style="padding: 8px 16px; font-size: 14px;">View Certificate</a>
+            </div>
+            
+            <!-- Certification Placeholder 2 -->
+            <div class="cert-card glass-card">
+                <div class="cert-icon">🏆</div>
+                <h3>JavaScript Algorithms</h3>
+                <p>Issued by: freeCodeCamp</p>
+                <br>
+                <a href="#" class="btn view-cert-btn" style="padding: 8px 16px; font-size: 14px;">View Certificate</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal for Certificates -->
+    <div id="certModal" class="modal">
+        <span class="close">&times;</span>
+        <div class="modal-content glass-card" style="text-align: center; color: white; padding: 50px;">
+            <h2>Certificate Viewer</h2>
+            <p style="margin-top: 20px; color: var(--text-secondary);">Image will be displayed here once added.</p>
+            <img class="modal-content" id="modalImage" style="display:none; max-width: 100%; height: auto; border: none;">
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Mamatha. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
